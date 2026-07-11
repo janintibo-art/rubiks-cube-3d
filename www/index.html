@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Rubik's Cube 3D</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="theme-color" content="#0d0d12" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="renderCanvas" touch-action="none"></canvas>
+
+  <div id="ui">
+    <div id="topBar">
+      <span id="title">Rubik's Cube 3D</span>
+      <button id="btnDir" class="dirToggle">↻ CW</button>
+    </div>
+
+    <div id="faceButtons">
+      <button class="face" data-face="U">U</button>
+      <button class="face" data-face="D">D</button>
+      <button class="face" data-face="L">L</button>
+      <button class="face" data-face="R">R</button>
+      <button class="face" data-face="F">F</button>
+      <button class="face" data-face="B">B</button>
+    </div>
+
+    <div id="actionButtons">
+      <button id="btnScramble">🔀 Mélanger</button>
+      <button id="btnReset">↺ Réinitialiser</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.babylonjs.com/babylon.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

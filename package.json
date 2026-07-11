@@ -1,0 +1,11 @@
+{
+  "name": "rubikscube3d",
+  "displayName": "Rubik's Cube 3D",
+  "version": "1.0.0",
+  "description": "Un Rubik's Cube 3D interactif avec Babylon.js, adapté au mobile.",
+  "main": "index.js",
+  "license": "MIT",
+  "devDependencies": {
+    "cordova-android": "^13.0.0"
+  }
+}
